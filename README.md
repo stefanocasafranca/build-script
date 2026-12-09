@@ -16,14 +16,14 @@
 
 ```bash
 # Install from GitHub
-claude plugin install stefanocasafranca/claude-build-script-plugin
+claude plugin install stefanocasafranca/build-script
 ```
 
 ### Manual installation
 
 ```bash
 # Clone to Claude plugins directory
-git clone https://github.com/stefanocasafranca/claude-build-script-plugin \
+git clone https://github.com/stefanocasafranca/build-script \
   ~/.claude/plugins/local/build_script
 ```
 
